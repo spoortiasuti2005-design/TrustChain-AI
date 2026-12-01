@@ -89,7 +89,7 @@ export const AiSideAssistant: React.FC<AiSideAssistantProps> = ({
       ];
 
   return (
-    <aside className="rounded-xl border border-slate-800 bg-[#0D1424] flex flex-col h-full min-h-[540px] max-h-[820px] lg:sticky lg:top-6">
+    <aside className="rounded-xl border border-slate-800 bg-[#0D1424] flex flex-col h-full min-h-135 max-h-205 lg:sticky lg:top-6">
       {/* Header */}
       <div className="p-4 border-b border-slate-800 flex items-center justify-between gap-2">
         <div className="flex items-center gap-2.5 min-w-0">
@@ -125,7 +125,7 @@ export const AiSideAssistant: React.FC<AiSideAssistantProps> = ({
       <div className="px-4 py-2.5 border-b border-slate-800 bg-[#070B14] text-[11px] space-y-1">
         <div className="flex items-center justify-between gap-2">
           <span className="text-slate-400">Active Context</span>
-          <span className="font-mono text-cyan-300 truncate max-w-[190px]">
+          <span className="font-mono text-cyan-300 truncate max-w-47.5">
             {context.category || (context.sourceView === 'document-upload' ? 'Document Upload' : 'Scanner Ready')}
           </span>
         </div>
